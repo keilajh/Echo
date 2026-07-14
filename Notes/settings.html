@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Echo Settings</title>
+
+<link rel="stylesheet" href="css/settings.css">
+
+</head>
+
+
+<body>
+
+
+<div class="settings-page">
+
+
+
+<!-- HEADER -->
+
+<header class="settings-header">
+
+
+<button onclick="goBack()">
+
+←
+
+</button>
+
+
+<h1>
+
+⚙️ Settings
+
+</h1>
+
+
+</header>
+
+
+
+
+
+
+
+<!-- PROFILE CUSTOMIZATION -->
+
+<section class="settings-card">
+
+
+<h2>
+
+🎨 Customize Profile
+
+</h2>
+
+
+
+
+<div class="image-setting">
+
+
+<img
+
+id="previewPhoto"
+
+src="assets/default.png">
+
+
+
+<label>
+
+Change Profile Picture
+
+<input
+
+type="file"
+
+id="photoInput"
+
+accept="image/*">
+
+</label>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="image-setting">
+
+
+<img
+
+id="previewBanner"
+
+src="assets/default-banner.png">
+
+
+
+<label>
+
+Change Banner
+
+<input
+
+type="file"
+
+id="bannerInput"
+
+accept="image/*">
+
+</label>
+
+
+</div>
+
+
+
+
+
+
+
+<label>
+
+Display Name
+
+<input
+
+id="displayName"
+
+placeholder="Your name">
+
+</label>
+
+
+
+
+
+
+<label>
+
+Bio
+
+<textarea
+
+id="bio"
+
+placeholder="Tell people about yourself">
+
+</textarea>
+
+</label>
+
+
+
+
+
+
+<button
+
+class="save-btn"
+
+onclick="saveProfile()">
+
+Save Profile 💗
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- PRIVACY -->
+
+<section class="settings-card">
+
+
+<h2>
+
+🔒 Privacy Settings
+
+</h2>
+
+
+
+<label class="switch-row">
+
+
+Allow Messages
+
+
+<input
+
+type="checkbox"
+
+id="allowMessages"
+
+checked>
+
+
+</label>
+
+
+
+
+
+<label class="switch-row">
+
+
+Show Online Status
+
+
+<input
+
+type="checkbox"
+
+id="showOnline"
+
+checked>
+
+
+</label>
+
+
+
+
+
+
+<label class="switch-row">
+
+
+Allow Anonymous Messages
+
+
+<input
+
+type="checkbox"
+
+id="allowAnonymous"
+
+checked>
+
+
+</label>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- SECURITY -->
+
+<section class="settings-card">
+
+
+<h2>
+
+🛡 Security
+
+</h2>
+
+
+
+<button
+
+class="option-btn"
+
+onclick="changePassword()">
+
+🔑 Change Password
+
+</button>
+
+
+
+
+<button
+
+class="option-btn"
+
+onclick="securitySessions()">
+
+📱 Active Sessions
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- REPORT -->
+
+<section class="settings-card">
+
+
+<h2>
+
+🚨 Report User
+
+</h2>
+
+
+
+<p>
+
+Report accounts that break Echo rules.
+
+</p>
+
+
+
+<button
+
+class="danger-btn"
+
+onclick="openReport()">
+
+Report A User 🚨
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- LOGOUT -->
+
+<section class="settings-card">
+
+
+<button
+
+class="logout-btn"
+
+onclick="logout()">
+
+🚪 Log Out
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- REPORT POPUP -->
+
+
+<div
+
+id="reportPopup"
+
+class="popup">
+
+
+<div class="popup-box">
+
+
+<h2>
+
+Report User
+
+</h2>
+
+
+
+
+<input
+
+id="reportUsername"
+
+placeholder="@username">
+
+
+
+
+
+
+<select id="reportReason">
+
+
+<option>
+
+Spam
+
+</option>
+
+
+<option>
+
+Harassment
+
+</option>
+
+
+<option>
+
+Fake Account
+
+</option>
+
+
+<option>
+
+Inappropriate Content
+
+</option>
+
+
+<option>
+
+Other
+
+</option>
+
+
+</select>
+
+
+
+
+
+
+
+<textarea
+
+id="reportDetails"
+
+placeholder="Explain what happened">
+
+</textarea>
+
+
+
+
+
+
+
+<button
+
+onclick="submitReport()">
+
+Send Report 🚨
+
+</button>
+
+
+
+
+<button
+
+onclick="closeReport()">
+
+Cancel
+
+</button>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<script type="module" src="js/settings.js"></script>
+
+
+
+<script>
+
+function goBack(){
+
+history.back();
+
+}
+
+</script>
+
+
+
+</body>
+
+</html>

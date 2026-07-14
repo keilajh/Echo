@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Echo Admin</title>
+
+
+<link rel="stylesheet" href="css/admin.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="admin-layout">
+
+
+
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+
+<h1>
+💌 Echo
+</h1>
+
+
+
+<div class="admin-profile">
+
+
+<img 
+id="adminAvatar"
+src="assets/default.png">
+
+
+
+<h3 id="adminName">
+Loading...
+</h3>
+
+
+
+<p id="adminUsername">
+@admin
+</p>
+
+
+
+<span>
+👑 Administrator
+</span>
+
+
+</div>
+
+
+
+
+
+<button onclick="showSection('home')">
+
+🏠 Dashboard
+
+</button>
+
+
+
+<button onclick="showSection('users')">
+
+👥 Users
+
+</button>
+
+
+
+<button onclick="showSection('messages')">
+
+💬 Messages
+
+</button>
+
+
+
+<button onclick="showSection('announcements')">
+
+📢 Announcements
+
+</button>
+
+
+
+<button onclick="showSection('badges')">
+
+🏅 Badges
+
+</button>
+
+
+
+<button onclick="goBack()">
+
+💌 Back To Echo
+
+</button>
+
+
+
+</aside>
+
+
+
+
+
+
+
+
+<!-- MAIN -->
+
+<main>
+
+
+
+
+
+<section id="home" class="section active">
+
+
+<h1>
+Echo Admin Dashboard
+</h1>
+
+
+<div class="stats">
+
+
+<div>
+
+<h2 id="totalUsers">
+0
+</h2>
+
+<p>
+Users
+</p>
+
+</div>
+
+
+
+<div>
+
+<h2 id="totalPosts">
+0
+</h2>
+
+<p>
+Posts
+</p>
+
+</div>
+
+
+
+<div>
+
+<h2 id="onlineCount">
+0
+</h2>
+
+<p>
+Online
+</p>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<!-- USERS -->
+
+<section id="users" class="section">
+
+
+<h2>
+User Management
+</h2>
+
+
+
+<input 
+id="userSearch"
+placeholder="Search username...">
+
+
+
+<div id="usersContainer">
+
+Loading...
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- MESSAGES -->
+
+<section id="messages" class="section">
+
+
+<h2>
+User Messages
+</h2>
+
+
+
+<div id="messagesContainer">
+
+No messages yet.
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ANNOUNCEMENTS -->
+
+<section id="announcements" class="section">
+
+
+<h2>
+Send Announcement
+</h2>
+
+
+
+<input 
+id="announcementTitle"
+placeholder="Title">
+
+
+
+<textarea 
+id="announcementText"
+placeholder="Write announcement...">
+</textarea>
+
+
+
+
+<button onclick="sendAnnouncement()">
+
+📢 Send
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- BADGES -->
+
+<section id="badges" class="section">
+
+
+<h2>
+Award Badge
+</h2>
+
+
+
+
+<input 
+id="badgeUsername"
+placeholder="Username">
+
+
+
+
+
+<select id="badgeSelect">
+
+
+<option value="💎 Verified">
+
+💎 Verified
+
+</option>
+
+
+<option value="🌟 Early Supporter">
+
+🌟 Early Supporter
+
+</option>
+
+
+<option value="🔥 Top Creator">
+
+🔥 Top Creator
+
+</option>
+
+
+<option value="🎨 Artist">
+
+🎨 Artist
+
+</option>
+
+
+<option value="🎵 Music Lover">
+
+🎵 Music Lover
+
+</option>
+
+
+<option value="💖 Kindness">
+
+💖 Kindness
+
+</option>
+
+
+<option value="👑 VIP">
+
+👑 VIP
+
+</option>
+
+
+</select>
+
+
+
+
+<button onclick="awardBadge()">
+
+🏅 Give Badge
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+</main>
+
+
+
+</div>
+
+
+
+
+
+
+
+<script>
+
+
+function showSection(id){
+
+
+document
+.querySelectorAll(".section")
+.forEach(section=>{
+
+section.classList.remove("active");
+
+});
+
+
+document
+.getElementById(id)
+.classList.add("active");
+
+
+}
+
+
+
+
+function goBack(){
+
+window.location.href="dashboard.html";
+
+}
+
+
+</script>
+
+
+
+<script 
+type="module"
+src="js/admin.js">
+
+</script>
+
+
+</body>
+
+</html>

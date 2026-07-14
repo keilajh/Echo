@@ -1,0 +1,335 @@
+/* =========================
+   ECHO USERS PAGE CSS
+========================= */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    min-height:100vh;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #f8f1ff,
+    #fff4fb,
+    #eef7ff
+    );
+
+    color:#4d3d68;
+
+    padding:25px;
+
+}
+
+
+
+
+/* PAGE */
+
+.users-page{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+
+
+
+
+/* HEADER */
+
+header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+header button{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+header h1{
+
+    color:#59417c;
+
+    font-size:30px;
+
+}
+
+
+
+
+
+/* SEARCH */
+
+.search-box{
+
+    margin-bottom:25px;
+
+}
+
+
+
+#searchUsers{
+
+    width:100%;
+
+    padding:16px 20px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:white;
+
+    font-size:15px;
+
+    outline:none;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.06);
+
+}
+
+
+
+
+
+
+
+/* ONLINE USERS */
+
+#onlineUsersList{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+
+
+
+
+
+.online-user{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    box-shadow:
+
+    0 12px 30px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+
+
+
+.online-user:hover{
+
+    transform:translateY(-4px);
+
+}
+
+
+
+
+
+/* PROFILE IMAGE */
+
+.online-user img{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid #e2caff;
+
+}
+
+
+
+
+
+/* USER INFO */
+
+.online-user div{
+
+    flex:1;
+
+}
+
+
+
+.online-user b{
+
+    font-size:18px;
+
+    color:#523976;
+
+}
+
+
+
+.online-user p{
+
+    color:#9688ae;
+
+    margin-top:5px;
+
+}
+
+
+
+
+
+
+/* ONLINE DOT */
+
+.online-user span{
+
+    background:#dfffe8;
+
+    width:35px;
+
+    height:35px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* EMPTY STATE */
+
+.empty-users{
+
+    background:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:25px;
+
+    color:#8d7ca8;
+
+}
+
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+
+body{
+
+padding:15px;
+
+}
+
+
+
+header h1{
+
+font-size:22px;
+
+}
+
+
+
+.online-user{
+
+padding:15px;
+
+}
+
+
+
+.online-user img{
+
+width:55px;
+
+height:55px;
+
+}
+
+
+}

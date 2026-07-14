@@ -1,0 +1,461 @@
+/* =========================
+   ECHO INBOX STYLE
+========================= */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins, Arial, sans-serif;
+
+}
+
+
+
+body{
+
+    background:#f6f1ff;
+
+    color:#333;
+
+}
+
+
+
+
+
+
+
+/* PAGE */
+
+
+.inbox-page{
+
+    max-width:700px;
+
+    margin:auto;
+
+    padding:20px;
+
+    padding-bottom:80px;
+
+}
+
+
+
+
+
+
+
+/* =========================
+   HEADER
+========================= */
+
+
+.inbox-header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-bottom:25px;
+
+    position:relative;
+
+}
+
+
+
+.inbox-header h1{
+
+    font-size:28px;
+
+}
+
+
+
+
+
+
+.back-btn{
+
+
+    position:absolute;
+
+    left:0;
+
+
+    width:45px;
+
+    height:45px;
+
+
+    border:none;
+
+    border-radius:50%;
+
+
+    background:white;
+
+
+    font-size:25px;
+
+
+    cursor:pointer;
+
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.08);
+
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   MESSAGE CARD
+========================= */
+
+
+.message-card{
+
+
+    background:white;
+
+
+    border-radius:25px;
+
+
+    padding:20px;
+
+
+    margin-bottom:20px;
+
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,.08);
+
+
+}
+
+
+
+
+
+
+
+
+/* SENDER */
+
+
+.sender{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:12px;
+
+
+}
+
+
+
+.sender img{
+
+
+    width:55px;
+
+
+    height:55px;
+
+
+    border-radius:50%;
+
+
+    object-fit:cover;
+
+
+}
+
+
+
+.sender h3{
+
+
+    font-size:17px;
+
+
+}
+
+
+
+.sender p{
+
+
+    color:#888;
+
+
+    font-size:13px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* MESSAGE */
+
+
+.message-text{
+
+
+    margin:18px 0;
+
+
+    background:#f5efff;
+
+
+    padding:15px;
+
+
+    border-radius:20px;
+
+
+    line-height:1.5;
+
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   REACTIONS
+========================= */
+
+
+.reactions{
+
+
+    display:flex;
+
+
+    gap:10px;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+.reactions button{
+
+
+    border:none;
+
+
+    background:#eee5ff;
+
+
+    width:42px;
+
+
+    height:42px;
+
+
+    border-radius:50%;
+
+
+    font-size:20px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+.reactions button:hover{
+
+
+    transform:scale(1.1);
+
+
+}
+
+
+
+
+
+
+
+
+/* =========================
+   REPLY
+========================= */
+
+
+.message-card textarea{
+
+
+    width:100%;
+
+
+    height:80px;
+
+
+    border:none;
+
+
+    outline:none;
+
+
+    resize:none;
+
+
+    padding:15px;
+
+
+    border-radius:20px;
+
+
+    background:#f7f7ff;
+
+
+    margin-top:10px;
+
+
+}
+
+
+
+
+
+.message-card > button{
+
+
+    width:100%;
+
+
+    margin-top:10px;
+
+
+    padding:13px;
+
+
+    border:none;
+
+
+    border-radius:25px;
+
+
+    background:#8a55ff;
+
+
+    color:white;
+
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+
+
+
+/* REPLY DISPLAY */
+
+
+.reply{
+
+
+    background:#eeeeff;
+
+
+    padding:10px 15px;
+
+
+    border-radius:18px;
+
+
+    margin-top:10px;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* =========================
+   MOBILE
+========================= */
+
+
+@media(max-width:600px){
+
+
+.inbox-page{
+
+    padding:15px;
+
+}
+
+
+
+.message-card{
+
+    border-radius:20px;
+
+}
+
+
+
+.inbox-header h1{
+
+    font-size:24px;
+
+}
+
+
+}

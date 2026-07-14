@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Echo Home</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+</head>
+
+
+<body>
+
+
+<div class="app">
+
+
+
+<!-- HEADER -->
+
+<header>
+
+
+<div class="profile-mini">
+
+
+<img
+id="userPhoto"
+src="assets/default.png"
+>
+
+
+
+<div>
+
+
+<h3 id="userName">
+Loading...
+</h3>
+
+
+<p id="userTag">
+@username
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="actions">
+
+
+<button onclick="settings()">
+
+⚙️
+
+</button>
+
+
+
+
+
+<button
+
+id="adminBtn"
+
+style="display:none"
+
+onclick="goAdmin()">
+
+👑
+
+</button>
+
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+
+<!-- WELCOME -->
+
+<section class="welcome">
+
+
+<h1>
+
+Welcome back ✨
+
+</h1>
+
+
+<p>
+
+Connect, share, and discover people.
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- FEED -->
+
+<section class="feed">
+
+
+<h2>
+
+✨ Echo Feed
+
+</h2>
+
+
+
+
+
+<div class="create-post">
+
+
+<textarea
+
+id="postText"
+
+placeholder="What's on your mind? 💭">
+
+</textarea>
+
+
+
+
+<button onclick="createPost()">
+
+✨ Post
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div id="feedPosts">
+
+Loading posts...
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ONLINE USERS -->
+
+<section class="online">
+
+
+<h2>
+
+🟢 Online Users
+
+</h2>
+
+
+
+
+<div id="onlineUsers">
+
+Loading users...
+
+</div>
+
+
+
+
+
+<button onclick="users()">
+
+👥 Find People
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- NAV -->
+
+<nav>
+
+
+
+<button>
+
+🏠
+
+</button>
+
+
+
+
+
+
+<button
+
+class="nav-message-btn"
+
+onclick="messages()">
+
+
+
+💌
+
+
+<span id="unreadBadge">
+
+0
+
+</span>
+
+
+</button>
+
+
+
+
+
+
+
+<button onclick="users()">
+
+👥
+
+</button>
+
+
+
+
+
+
+<button onclick="profile()">
+
+👤
+
+</button>
+
+
+
+</nav>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<script
+
+type="module"
+
+src="js/dashboard.js">
+
+</script>
+
+
+
+<script
+
+type="module"
+
+src="js/status.js">
+
+</script>
+
+
+
+<script
+
+type="module"
+
+src="js/feed.js">
+
+</script>
+
+
+
+</body>
+
+</html>

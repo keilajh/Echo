@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Echo Inbox</title>
+
+
+<link rel="stylesheet" href="css/inbox.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="inbox-page">
+
+
+
+<header class="inbox-header">
+
+
+<button 
+class="back-btn"
+onclick="goBack()">
+
+←
+
+</button>
+
+
+
+<h1>
+
+💌 Inbox
+
+</h1>
+
+
+
+</header>
+
+
+
+
+
+
+<div id="messagesContainer">
+
+Loading messages...
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+<script>
+
+function goBack(){
+
+history.back();
+
+}
+
+</script>
+
+
+
+
+
+<script
+
+type="module"
+
+src="js/inbox.js">
+
+</script>
+
+
+
+</body>
+
+</html>
